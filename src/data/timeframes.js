@@ -1,0 +1,14 @@
+// src/data/timeframes.js
+const SECONDS_IN_HOUR = 3600;
+const SECONDS_IN_DAY = 86400;
+const SECONDS_IN_WEEK = 7 * SECONDS_IN_DAY;
+const SECONDS_IN_MONTH = 30 * SECONDS_IN_DAY;
+const SECONDS_IN_YEAR = 365 * SECONDS_IN_DAY;
+
+export const TIMEFRAMES = {
+  hour: SECONDS_IN_HOUR,
+  day: SECONDS_IN_DAY,
+  week: SECONDS_IN_WEEK,
+  month: SECONDS_IN_MONTH,
+  year: SECONDS_IN_YEAR,
+};
