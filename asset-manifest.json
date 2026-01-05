@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/uniswap-v3-analytics/static/css/main.e6c13ad2.css",
+    "main.js": "/uniswap-v3-analytics/static/js/main.3206ae1c.js",
+    "static/js/453.04643b0a.chunk.js": "/uniswap-v3-analytics/static/js/453.04643b0a.chunk.js",
+    "index.html": "/uniswap-v3-analytics/index.html",
+    "main.e6c13ad2.css.map": "/uniswap-v3-analytics/static/css/main.e6c13ad2.css.map",
+    "main.3206ae1c.js.map": "/uniswap-v3-analytics/static/js/main.3206ae1c.js.map",
+    "453.04643b0a.chunk.js.map": "/uniswap-v3-analytics/static/js/453.04643b0a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3206ae1c.js"
+  ]
+}
